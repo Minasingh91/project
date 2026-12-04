@@ -1,0 +1,193 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f5ed;
+  color: #183d30;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.scan-navbar {
+  background: #123f32;
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.scan-logo {
+  color: white;
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.logo-heart {
+  color: #f2e5c9;
+  margin-right: 7px;
+}
+
+.back-link {
+  color: white;
+  text-decoration: none;
+}
+
+.scan-main {
+  flex: 1;
+  width: 100%;
+  padding: 45px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.scan-card {
+  width: 100%;
+  max-width: 650px;
+  background: white;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(18, 63, 50, 0.10);
+}
+
+.scan-label {
+  color: #477a60;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.scan-card h1 {
+  margin: 12px 0;
+  font-size: clamp(26px, 5vw, 36px);
+}
+
+.scan-description {
+  color: #63736b;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.scanner-frame {
+  border: 2px dashed #9bb8a6;
+  border-radius: 14px;
+  padding: 12px;
+  overflow: hidden;
+}
+
+#reader {
+  width: 100%;
+  border: none !important;
+}
+
+#reader video {
+  border-radius: 10px;
+}
+
+#reader img {
+  max-width: 100%;
+}
+
+#reader button,
+#reader select {
+  margin: 8px;
+  padding: 9px 12px;
+  border-radius: 7px;
+}
+
+#reader__dashboard_section_csr span {
+  display: inline-block;
+  margin: 6px;
+}
+
+#scan-status {
+  color: #477a60;
+  font-size: 14px;
+  margin: 16px 0;
+  line-height: 1.5;
+}
+
+.scan-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.scan-buttons button,
+.copy-btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.start-btn,
+.copy-btn {
+  background: #176b50;
+  color: white;
+}
+
+.stop-btn {
+  background: #eeeae0;
+  color: #183d30;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.result-box {
+  margin-top: 24px;
+  padding: 18px;
+  background: #f1f6f0;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+
+.result-box h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+#scan-result {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.safety-note {
+  margin-top: 24px;
+  color: #6c756f;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.scan-footer {
+  text-align: center;
+  padding: 20px;
+  color: #63736b;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .scan-card {
+    padding: 20px 16px;
+  }
+
+  .scan-navbar {
+    padding: 16px;
+  }
+
+  .scan-buttons button {
+    flex: 1;
+  }
+}
